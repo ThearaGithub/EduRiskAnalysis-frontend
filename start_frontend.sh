@@ -15,4 +15,4 @@ source .venv/bin/activate
 echo "Starting EduRisk Analytics frontend at http://127.0.0.1:8501"
 echo "Press Ctrl+C to stop the frontend."
 
-streamlit run app.py --server.headless true
+streamlit run app.py --server.headless true --server.address 127.0.0.1
